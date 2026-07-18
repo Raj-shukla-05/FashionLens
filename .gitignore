@@ -1,0 +1,10 @@
+data/raw/images/
+data/raw/annotations/
+data/processed/
+eval/results/*.html
+eval/curated_candidates.html
+__pycache__/
+*.pyc
+.venv/
+venv/
+artifacts/
